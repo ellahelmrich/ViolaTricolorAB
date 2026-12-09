@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <!-- UTF-8 gör att svenska bokstäver som å, ä och ö visas korrekt. -->
+    <meta charset="UTF-8">
+
+    <!-- Gör att hemsidan anpassas efter skärmens bredd. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titeln som visas i webbläsarens flik. -->
+    <title>Presentpaket | Viola Tricolor</title>
+
+    <!-- Kopplar HTML-filen till vår gemensamma CSS-fil. -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Hämtar typsnitten från Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+
+<!-- En gemensam klass för buketter, fröer och presentpaket vilket gör det lättare att inte behöva skriva om cssen fler gånger. -->
+<body class="buketter-froer">
+
+
+    <!-- NAVIGATION -->
+
+    <!-- Navigationsmenyn gör det lättare för användaren att klicka sig fram.-->
+    <header>
+        <nav class="nav">
+
+            <!-- <a href> och <img> används så kunden kan även komma till sidan via bilder
+                alt texten gör så att kunder med skärmsläsare kan förstå bildens innehåll. -->
+            <a href="index.html">
+                <img src="Bilder/logotyp-horisontell.png" alt="Viola Tricolor logga">
+            </a>
+
+            <!-- Navigationslänkarna är placerade i en lista
+                 för att skapa en semantisk struktur. -->
+            <ul>
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="produkter.html">Produkter</a></li>
+                <li><a href="blomsterbud.html">Blomsterbud</a></li>
+                <li><a href="index.html#om-oss">Om oss</a></li>
+
+
+                <li>
+                    <a href="kundvagn.html">
+                        <img src="Bilder/kundvagn.png" alt="Kundvagn" class="kundvagn-ikon">
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HEADERBILD -->
+
+    <!-- Figure används för att placera headerbilden i ett eget element.
+         Klassen headerbild återanvänds på flera sidor så bilderna får samma layout.
+         WebP används för att minska bildens filstorlek. -->
+    <figure class="headerbild">
+        <img src="Bilder/presentpaket.header.webp" alt="Presentpaket med blommor">
+    </figure>
+
+
+    <!-- HUVUDINNEHÅLL -->
+
+    <!-- Main innehåller sidans huvudsakliga innehåll. -->
+    <main>
+
+        <!-- Section används för att gruppera sidans rubrik och introduktionstext.
+             id gör det möjligt att styla denna sektion separat i CSS. -->
+        <section id="presentpaket">
+
+            <div class="produktinformation">
+
+                <!-- h1 används för att skapa sidans huvudrubrik -->
+                <h1>Presentpaket</h1>
+
+                <p>
+                    Vill du ge bort något? Genom att välja bland
+                    flera färdiga presentpaket blir det enkelt
+                    att överraska och uppvakta någon du tycker om.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUKTUTBUD -->
+
+        <!-- Div används för att gruppera alla produkter så de kan placeras
+             bredvid varandra i CSS. -->
+        <div class="produkt-container">
+
+
+            <!-- FÖDELSEDAGSKORG -->
+
+            <!-- Varje produkt är placerad i en egen section.
+                 <a href> placeras runt hela produktens innehåll så kunden
+                 kan klicka på både bilden, produktnamnet och priset. -->
+            <section class="produkt">
+                <a href="fodelsedagspaket.html">
+
+
+                    <div class="produktbild">
+                        <img src="Bilder/presentkorg.fodelsedag1.jpg" alt="Presentkorg för en födelsedag">
+                    </div>
+
+
+                    <!-- h2 används för att skapa en rubrik för produkten. -->
+                    <div class="produktinformation">
+                        <h2>Födelsedagskorg</h2>
+                        <p class="pris">399 kr</p>
+                    </div>
+
+                </a>
+            </section>
+
+
+            <!-- JULKORG -->
+
+            <!-- Samma klasser används för alla produkter så de får samma layout
+                 och vi inte behöver skriva om cssen fler gånger. -->
+            <section class="produkt">
+                <a href="julpaket.html">
+
+                    <div class="produktbild">
+                        <img src="Bilder/presentkorg.jul1.jpg" alt="Presentkorg med jultema">
+                    </div>
+
+                    <div class="produktinformation">
+                        <h2>Julkorg</h2>
+                        <p class="pris">449 kr</p>
+                    </div>
+
+                </a>
+            </section>
+
+
+            <!-- MAMMA-PRESENTKORG -->
+
+            <section class="produkt">
+                <a href="mammapaket.html">
+
+                    <div class="produktbild">
+                        <img src="Bilder/presentkorg.mamma1.jpg" alt="Presentkorg till mamma med blommor och gåvor">
+                    </div>
+
+                    <div class="produktinformation">
+                        <h2>Mamma-presentkorg</h2>
+                        <p class="pris">399 kr</p>
+                    </div>
+
+                </a>
+            </section>
+
+
+            <!-- PAPPA-PRESENTKORG -->
+
+            <section class="produkt">
+                <a href="pappapaket.html">
+
+                    <div class="produktbild">
+                        <img src="Bilder/presentkorg.pappa1.jpg" alt="Presentkorg till pappa med utvalda gåvor">
+                    </div>
+
+                    <div class="produktinformation">
+                        <h2>Pappa-presentkorg</h2>
+                        <p class="pris">399 kr</p>
+                    </div>
+
+                </a>
+            </section>
+
+        </div>
+
+        <!-- Länk tillbaka till produkter -->
+        <a href="produkter.html" class="tillbaka-lank">Tillbaka till produkter</a>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <!-- footern är samma på alla sidor och visar all viktig information -->
+    <footer>
+
+        <!-- strong elementet används för att framhäva viktig information
+             h4 används för att skapa en underrubrik -->
+        <section class="footer-kontakt">
+            <h3>KONTAKT</h3>
+            <p>Telefon: <strong>0660-880 66</strong></p>
+            <p>E-mail: <strong>violatricolorab@ornskoldsvik.se</strong></p>
+            <p>Adress: <strong>Lasarettsgatan 15c</strong></p>
+            <p>Butikens adress: <strong>891 33 Örnsköldsvik</strong></p>
+        </section>
+
+
+        <section class="oppettider">
+            <h3>ÖPPETTIDER</h3>
+            <p>Måndag–fredag: <strong>10.00–18.00</strong></p>
+            <p>Lördag: <strong>10.00–15.00</strong></p>
+            <p>Söndag: <strong>11.00 - 15.00</strong></p>
+        </section>
+
+
+        <!-- Länkarna tar kunden till sociala medier.
+             target="_blank" gör att länkarna öppnas i en ny flik. -->
+        <section class="sociala-medier">
+            <h3>FÖLJ OSS</h3>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        </section>
+
+
+        <section class="faq">
+            <h3>KUNDSERVICE</h3>
+            <p>Har du frågor? Besök vår FAQ.</p>
+            <a href="faq.html">FAQ</a>
+        </section>
+
+
+        <p>&copy; 2026 Viola Tricolor AB</p>
+
+    </footer>
+
+</body>
+</html>

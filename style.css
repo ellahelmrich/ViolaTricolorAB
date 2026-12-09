@@ -1,0 +1,1123 @@
+
+/* ---------- GRUNDINSTÃLLNINGAR ------------- */
+
+/* Padding och border inkluderas i elementens storlek. */
+* {
+    box-sizing: border-box;
+}
+
+/* Färgsättningen utgår från kundens grafiska profil.
+   Montserrat används för att skapa en lättläst brödtext. */
+body {
+    margin: 0;
+    background-color: #f4f0e4;
+    color: #41175e;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Bodoni Moda används för rubrikerna för att skapa
+   ett enhetligt uttryck tillsammans med logotypen. */
+h1, h2, h3 {
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
+    font-optical-sizing: none;
+    color: #41175e;
+}
+
+/* Gemensam visuell hierarki för hela webbplatsen. */
+h1 {
+    font-size: clamp(25px, 4vw, 45px);
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+
+/* Alla rubriker skrivs med stora bokstäver */
+h1,
+h2,
+h3
+ {
+    text-transform: uppercase;
+}
+
+
+a {
+    color: #41175e;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Viktig information som öppettider och leveranstider
+   framhävs för att skapa en tydlig visuell hierarki. */
+strong {
+    font-weight: 700;
+}
+
+/* Tydlig markering vid navigering med tangentbord. */
+a:focus-visible,
+summary:focus-visible {
+    outline: 2px solid #41175e;
+    outline-offset: 5px;
+}
+
+
+
+/* ---------- STARTSIDAN, HEADER & TOPPRAD, LOGOTYP, KUNDVAGN OCH BILD. ------------- */
+
+/* Begränsar logotypens bredd och låter höjden
+   följa med för att behålla proportionerna. */
+.logotyp-startsida img {
+    width: 250px;
+    height: auto;
+}
+
+/* Placerar headerbilderna i en rad med fast mellanrum
+   och full bredd innanför behållaren. */
+.headerbild-startsida {
+    display: flex;
+    gap: 10px;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* Fördelar de tre bilderna jämnt över radens bredd. */
+.headerbild-startsida img {
+    width: 33.33%;
+}
+
+/* Ger kundvagnsikonen en fast storlek och tar bort
+   extra radavstånd under bilden. */
+.kundvagn-startsida img {
+    width: 32px;
+    height: auto;
+    display: block;
+}
+
+/* Placerar logotypen till vänster och kundvagnen
+   till höger. */
+.topprad-startsida {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 25px;
+}
+
+
+
+/* ---------- STARTSIDAN - INNEHÅLL, INTRODUKTION, UTBUD, ÖPPETTIDER OCH OM OSS. ------------- */
+
+/* Centrerar menylänkarna på en rad utan punktlistor
+   med en avskiljande linje nertill. */
+.nav-startsida {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+    font-size: 14px;
+    border-bottom: 1px solid #41175e;
+    padding: 20px 45px;
+    margin: 0;
+}
+
+/* Gör hela klickytan på länken användbar med luft
+   kring texten och ökat bokstavsavstånd. */
+.nav-startsida a {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #41175e;
+    display: block;
+    letter-spacing: 2px;
+}
+
+/* Markerar länken med rundad ljuslila bakgrund
+   när pekaren förs över den. */
+.nav-startsida a:hover {
+    background-color:#d6c1e8;
+    border-radius: 30px;
+}
+
+/* Delar upp välkomstsektionen i två kolumner
+   med avgränsande linje mot nästa del. */
+.valkommen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 5%;
+    border-bottom: 1px solid #41175e;
+
+}
+
+/* Begränsar textkolumnens bredd och staplar
+   rubrik och stycke vertikalt. */
+.valkommen-text {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Styr bredden på bildkolumnen i välkomstsektionen. */
+.valkommen-bild {
+    width: 45%;
+}
+
+/* Anpassar bilden efter kolumnens bredd och behåller
+   naturliga proportioner. */
+.valkommen-bild img {
+    width: 100%;
+    height: auto;
+    display: block;
+    align-self: center;
+}
+
+
+
+/* ---------- UTBUD STARTSIDAN ------------- */
+
+/* Skapar en flexibel radbrytande layout för rubrik,
+   introduktion, bilder och underpuffar. */
+.utbud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 70px 5% 120px;
+}
+
+/* Rubriken sträcker sig över hela bredden. */
+.utbud h2 {
+    width: 100%;
+    margin: 0;
+}
+
+/* Introduktionstexten sträcker sig över hela bredden. */
+.utbud > p {
+    width: 100%;
+    margin: 0 0 10px;
+}
+
+/* Bilderna placeras bredvid varandra. */
+.utbud > img {
+    width: calc(50% - 10px);
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+/* Texten under respektive bild. */
+.utbud article {
+    width: calc(50% - 10px);
+}
+
+.utbud article h3 {
+    margin: 0 0 15px;
+}
+
+.utbud article p {
+    margin: 0 0 25px;
+}
+
+/* Knapparna under texterna. */
+.utbud article a {
+    display: inline-block;
+    background-color: #d6c1e8;
+    color: #41175e;
+    padding: 10px 45px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+.utbud a:hover {
+   background-color: #41175e;
+    color: #f4f0e4;
+}
+
+
+
+/* ---------- ÖPPETIDER OCH KONTAKT STARTSIDAN ------------- */
+
+/* Staplar öppettider och kontakt vertikalt. */
+.Öppettider {
+    display: flex;
+    flex-direction: column;
+    padding: 70px 5% 60px;
+}
+
+/* Öppettider och kontakt. */
+.Öppettider article {
+    width: 100%;
+}
+
+/* Bilden överst i sektionen. */
+.Öppettider article img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+/* Rubrikerna för öppettider och kontakt. */
+.Öppettider article h2 {
+    letter-spacing: 2px;
+    margin: 0 0 20px;
+}
+
+/* Texten under rubrikerna. */
+.Öppettider article p {
+    margin: 0 0 8px;
+}
+
+/* Avstånd mellan öppettider och kontakt. */
+.Öppettider article + article {
+    margin-top: 60px;
+}
+
+
+
+/* ---------- OM OSS STARTSIDAN ------------- */
+
+/* Ger sektionen en ljuslila bakgrundsyta med luft
+   runt innehållet. */
+.om-oss {
+    background-color: #d6c1e8;
+    padding: 50px 5%;
+}
+
+/* Flexbox placerar bild och text bredvid varandra.
+   Innehållsbredden begränsas för att skapa en
+   balanserad layout även på större skärmar. */
+.om-oss-innehall {
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* Bilden till vänster */
+.om-oss img {
+    width: 45%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+    }
+    
+
+/* Texten till höger */
+.om-oss-text {
+    flex: 1;
+    max-width: 650px;
+}
+
+/* Rubriken */
+.om-oss h2 {
+    letter-spacing: 5px;
+    margin: 0 0 10px;
+}
+
+/* Brödtexten */
+.om-oss p {
+    font-size: 16px;
+    margin: 0 0 25px;
+}
+
+
+
+/* ---------- GEMENSAM NAVIGATION, UNDERSIDOR ------------- */
+
+/* Flexbox placerar logotypen till vänster
+   och navigationslänkarna till höger. */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0%;
+    gap: 30px;
+    border-bottom: 1px solid #ece6d5;
+}
+
+/* Logotypens naturliga proportioner behålls. */
+.nav img {
+    width: 250px;
+    height: auto;
+}
+
+.nav .kundvagn-ikon {
+    width: 32px;
+}
+
+/* Horisontell navigation utan punktmarkeringar
+   eller webbläsarens standardmarginaler.
+   Radbrytning tillåts vid mindre skärmbredder. */
+.nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav li:last-child {
+    margin-left: -30px;
+}
+
+/* Versaler och bokstavsavstånd är inspirerade
+   av kundens referensbild för webbplatsen. */
+.nav a {
+    color: #41175e;
+    padding: 10px 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Rundade navigationslänkar följer webbplatsens knappdesign.
+   Padding skapar en större klickbar yta. */
+.nav li a {
+    display: block;
+    padding: 10px 20px;
+    border-radius: 30px;
+
+}
+
+/* Ljuslila bakgrund vid hover på navigationslänkarna,
+   med undantag för kundvagnsikonen. */
+.nav li a:not(:has(.kundvagn-ikon)):hover {
+    background-color: #d6c1e8;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+/* Minskar den klickbara ytans sidpadding
+   för att placera kundvagnen närmare navigeringslänkarna. */
+.nav li a.kundvagn-lank {
+    padding: 10px 5px;
+}
+
+
+
+/* ---------- GEMENSAMMA HEADERBILDER ------------- */
+
+/* Samma storlek på headerbilderna skapar ett
+   konsekvent visuellt uttryck på webbplatsen. */
+.headerbild {
+    margin: 0;
+    width: 100%;
+    height: clamp(200px, 35vw, 575px);
+    overflow: hidden;
+}
+
+.headerbild img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Anpassar beskärningen på FAQ-sidan för att
+   framhäva bukettens etikett och arbetsbänken. */
+.faq-page .headerbild img {
+    object-position: center 85%;
+}
+
+
+
+/* ---------- FAQ – SIDINNEHÅLL ------------- */
+
+/* En begränsad innehållsbredd förbättrar läsbarheten
+   och skapar luft på båda sidor av innehållet. */
+.faq-page main {
+    max-width: 50%;
+    margin: 0 auto;
+    padding: 40px 25px 80px;
+}
+
+/* Centrerar huvudrubriken och introduktionstexten. */
+.faq-page h1,
+.faq-page main > p {
+    text-align: center;
+}
+
+.faq-page h1 {
+    margin-bottom: 10px;
+}
+
+.faq-page main > p {
+    margin-bottom: 50px;
+}
+
+
+
+/* ---------- FAQ – FRÅGOR OCH SVAR ------------- */
+
+/* Tunna linjer separerar frågorna för att skapa
+   en tydlig och minimalistisk struktur. */
+.faq-page details {
+    border-bottom: 1px solid #41175e;
+    padding: 20px 0;
+}
+
+/* Flexbox placerar frågan till vänster
+   och symbolen för öppning och stängning till höger. */
+.faq-page summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Döljer webbläsarens förinställda pil. */
+.faq-page summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Plustecknet visar att frågan kan öppnas. */
+.faq-page summary::after {
+    content: "+";
+    font-size: 25px;
+    color: #41175e;
+}
+
+/* Minustecknet visar att frågan är öppen och kan stängas. */
+.faq-page details[open] summary::after {
+    content: "-";
+}
+
+
+
+/* ---------- INDIVIDUELLA PRODUKTSIDOR, PRODUKTBILDER, PRODUKTINFORMATION OCH KÖPKNAPP  ------------- */
+
+/* Centrerar huvudinnehållet på sidan med flexibla
+   sidomarginaler. Vänsterställd text skapar en tydlig
+   läsriktning och ett konsekvent visuellt uttryck. */
+.produktsida main {
+    width: 90%;
+    max-width: none;
+    margin: 50px auto;
+    text-align: left;
+    color: #41175e;
+}
+
+/* Flexbox placerar produktbilderna ovanför produktinformationen.
+   Mellanrummet skapar en tydlig separation mellan innehållet. */
+.produktsida .produkt {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* Flexbox placerar produktbilderna bredvid varandra.
+   Ett jämnt mellanrum skapar en sammanhängande layout. */
+.produktsida .produktbild {
+    display: flex;
+    gap: 25px;
+    width: 100%;
+}
+
+.produktsida .produktbild img {
+    width: 30%;
+    height: auto;
+    object-fit: contain;
+    border: 2px solid #41175e;
+}
+
+/* Produktinformationen följer samma vänsterkant som bilderna.
+   Radlängden begränsas för att förbättra läsbarheten. */
+.produktsida .produktinformation {
+    width: 100%;
+    max-width: 650px;
+}
+
+/* Minskar avståndet mellan rubriken och färgvalsknapparna. */
+.produktsida .produktinformation h2 {
+    margin-bottom: 0px;
+}
+
+/* Anpassar avståndet mellan produktnamnet och priset
+   för att tydliggöra deras visuella samband. */
+.produktsida h1 {
+    margin: 0 0 10px;
+}
+
+/* En större textstorlek framhäver produktens pris
+   och skapar en tydlig visuell hierarki. */
+.produktsida .pris {
+    font-size: 22px;
+    margin: 10px 0 20px;
+}
+
+/* Färgvalsknapparna placeras på en gemensam rad
+   med ett jämnt mellanrum mellan varje knapp. */
+.produktsida .fargval {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+/* KÖPKNAPP OCH GEMENSAMMA TILLBAKALÄNKAR */
+
+/* Köpknappen följer webbplatsens gemensamma knappdesign.
+   Ljuslila bakgrund, mörklila text, rundade hörn och
+   bokstavsavstånd skapar ett konsekvent visuellt uttryck. */
+.produktsida .produktinformation button {
+    background-color: #d6c1e8;
+    color: #41175e;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Omvänd färgsättning ger visuell återkoppling och
+   tydliggör att knappen är ett interaktivt element. */
+.produktsida .produktinformation button:hover {
+    background-color: #41175e;
+    color: #f4f0e4;
+}
+
+
+.produktsida main > a,
+.buketter-froer main > a,
+.blomsterbud-page .blomsterbud-knapp {
+    display: inline-block;
+    background-color: transparent;
+    color: #41175e;
+    border: 1px solid #41175e;
+    border-radius: 30px;
+    padding: 10px 20px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: none;
+    margin-top: 20px;
+}
+
+.produktsida main > a:hover,
+.buketter-froer main > a:hover,
+.blomsterbud-page .blomsterbud-knapp:hover {
+    background-color: #d6c1e8;
+    color: #41175e;
+}
+
+/* ODLINGSINFORMATION */
+
+/* En mörklila avdelare separerar odlingsinformationen
+   från produktinformationen och skapar en tydlig
+   visuell struktur på sidan. */
+.produktsida .odlingsinformation {
+    max-width: 650px;
+    margin: 50px 0 30px;
+    padding-top: 30px;
+    border-top: 1px solid #41175e;
+}
+
+/* Listan vänsterställs tillsammans med övrigt innehåll.
+   Indraget ger utrymme för punktmarkeringarna och
+   radavståndet gör odlingsråden lättare att överblicka. */
+.produktsida .odlingsinformation ul {
+    margin: 20px 0;
+    padding: 0 0 20px 20px;
+    line-height: 2;
+}
+
+
+
+/* ---------- PRODUKTÖVERSIKT - BUKETTER OCH FRÖER ------------- */
+
+/* Flexibla sidomarginaler skapar en gemensam linjering
+   med navigation, footer och övriga sidor. */
+.buketter-froer main {
+    width: 90%;
+    margin: 50px auto;
+    text-align: left;
+    color: #41175e;
+}
+
+/* Introduktionen vänsterställs och radlängden
+   begränsas för att förbättra läsbarheten. */
+.buketter-froer main > section > .produktinformation {
+    display: block;
+    max-width: 650px;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+/* Flexbox placerar de fyra produkterna bredvid varandra
+   i en horisontell rad med jämna mellanrum. */
+.buketter-froer .produkt-container {
+    display: flex;
+    gap: 25px;
+    padding: 30px 0;
+}
+
+/* Produkterna delar lika på det tillgängliga utrymmet
+   och produktinnehållet centreras. */
+.buketter-froer .produkt {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+/* Bilderna anpassas efter kolumnernas bredd
+   och behåller sina naturliga proportioner
+   för att visa hela produkten utan beskärning. */
+.buketter-froer .produktbild img {
+    width: 100%;
+    height: auto;
+}
+
+/* Produktnamn och pris placeras under bilderna.
+   Rundade hörn följer webbplatsens gemensamma formspråk. */
+.buketter-froer .produkt .produktinformation {
+    display: inline-block;
+    border-radius: 30px;
+}
+
+/* Produktnamnets storlek och avstånd skapar
+   en tydlig visuell hierarki. */
+.buketter-froer .produktinformation h2 {
+    margin: 10px 0 0;
+    padding: 5px 15px;
+}
+
+/* Ett mindre avstånd mellan produktnamn och pris
+   tydliggör deras visuella samband. */
+.buketter-froer .produktinformation .pris {
+    margin-top: 5px;
+    color: #41175e;
+}
+.buketter-froer .produktinformation h3 {
+    margin: 10px 0 0;
+    padding: 10px 20px;
+    display: inline-block;
+}
+
+/* Ljuslila bakgrund framhäver produktnamnet vid hover
+   medan priset behåller sitt ursprungliga utseende. */
+.buketter-froer .produkt a:hover h3 {
+    background-color: #d6c1e8;
+    border-radius: 30px;
+}
+
+/* Håller huvudrubriken på en och samma rad. */
+.buketter-froer #produkter .produktinformation h1 {
+    white-space: nowrap;
+}
+
+
+
+/* ---------- PRODUKTUTBUD, BUKETTER OCH FRÖER ------------- */
+
+/* Flexibla sidomarginaler skapar en gemensam linjering
+   med navigation, footer och övriga sidor. */
+.buketter-froer main {
+    width: 90%;
+    margin: 50px auto;
+    text-align: left;
+    color: #41175e;
+}
+
+/* Introduktionen vänsterställs och radlängden
+   begränsas för att förbättra läsbarheten. */
+.buketter-froer main > section > .produktinformation {
+    display: block;
+    max-width: 650px;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+/* Flexbox placerar de fyra produkterna bredvid varandra
+   i en horisontell rad med jämna mellanrum. */
+.buketter-froer .produkt-container {
+    display: flex;
+    gap: 25px;
+    padding: 30px 0;
+}
+
+/* Produkterna delar lika på det tillgängliga utrymmet
+   och produktinnehållet centreras. */
+.buketter-froer .produkt {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+/* Bilderna anpassas efter kolumnernas bredd
+   och behåller sina naturliga proportioner
+   för att visa hela produkten utan beskärning. */
+.buketter-froer .produktbild img {
+    width: 100%;
+    height: auto;
+}
+
+/* Produktnamn och pris placeras under bilderna.
+   Rundade hörn följer webbplatsens gemensamma formspråk. */
+.buketter-froer .produkt .produktinformation {
+    display: inline-block;
+    border-radius: 30px;
+}
+
+/* Produktnamnets storlek och avstånd skapar
+   en tydlig visuell hierarki. */
+.buketter-froer .produktinformation h2 {
+    margin: 10px 0 0;
+    padding: 5px 15px;
+}
+
+/* Ett mindre avstånd mellan produktnamn och pris
+   tydliggör deras visuella samband. */
+.buketter-froer .produktinformation .pris {
+    margin-top: 5px;
+    color: #41175e;
+}
+
+/* Ljuslila bakgrund framhäver produktnamnet vid hover
+   medan priset behåller sitt ursprungliga utseende. */
+.buketter-froer .produkt a:hover h2 {
+    background-color: #d6c1e8;
+    border-radius: 30px;
+}
+
+
+
+/* ---------- BLOMSTERBUD ------------- */
+
+/* Flexibla sidomarginaler skapar en gemensam linjering
+   med navigation, footer och övriga sidor. */
+.blomsterbud-page main {
+    width: 90%;
+    max-width: 1300px;
+    margin: 50px auto;
+}
+
+/* Centrerar huvudrubriken och skapar avstånd
+   till sidans första sektion. */
+.blomsterbud-page h1 {
+    text-align: left;
+    margin-bottom: 60px;
+}
+
+/* Flexbox placerar text och bild bredvid varandra.
+   Avståndet mellan sektionerna skapar en luftig layout. */
+.blomsterbud-page main > section {
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    margin-bottom: 80px;
+}
+
+/* Text och bild delar lika på det tillgängliga
+   utrymmet och anpassas efter skärmens bredd. */
+.blomsterbud-page .blomsterbud-text,
+.blomsterbud-page .blomsterbud-bild {
+    flex: 1;
+}
+
+/* Vänder placeringen av text och bild i varannan
+   sektion för att skapa variation i layouten. */
+.blomsterbud-page main > section:nth-of-type(even) {
+    flex-direction: row-reverse;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.blomsterbud-page main img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+/* Begränsar textens radlängd för att
+   förbättra läsbarheten. */
+.blomsterbud-page .blomsterbud-text {
+    max-width: 650px;
+}
+
+/* Tar bort webbläsarens standardmarginaler
+   runt figure-elementet. */
+.blomsterbud-page .blomsterbud-bild {
+   max-width: 550px;
+    margin: 0;
+}
+
+/* Bilderna anpassas efter tillgängligt utrymme
+   och behåller sina naturliga proportioner. */
+.blomsterbud-page .blomsterbud-bild img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Avstånd mellan rubriker och brödtext
+   skapar en tydlig visuell hierarki. */
+.blomsterbud-page main h2 {
+    margin-bottom: 20px;
+}
+
+.blomsterbud-page main h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.blomsterbud-page main p {
+    margin-bottom: 15px;
+}
+
+/* Indrag och avstånd mellan listpunkterna
+   gör informationen tydlig och lättläst. */
+.blomsterbud-page main ol,
+.blomsterbud-page main ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.blomsterbud-page main li {
+    margin-bottom: 10px;
+}
+
+
+
+/* ---------- KUNDVAGN ------------- */
+
+/* Avstånd mellan kundvagnens olika delar */
+body.produktsida main:has(.kundvagn-tabell) section {
+    padding: 2rem 0;
+}
+
+/* Intro */
+body.produktsida main:has(.kundvagn-tabell) #intro {
+    padding-top: 0;
+}
+
+body.produktsida main:has(.kundvagn-tabell) #intro p {
+    max-width: 60ch;
+}
+
+/* Tabell */
+body.produktsida .tabell-ram {
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+}
+
+body.produktsida .kundvagn-tabell {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+}
+
+body.produktsida .kundvagn-tabell th {
+    font-family: "Bodoni Moda", serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    text-align: left;
+    padding: 0 1rem 0.9rem 0;
+    border-bottom: 1px solid 	#41175e;
+}
+
+body.produktsida .kundvagn-tabell td {
+    padding: 1.25rem 1rem 1.25rem 0;
+    border-bottom: 1px solid rgba(65, 23, 94, 0.25);
+    vertical-align: middle;
+}
+
+/* Produkt i tabellen */
+body.produktsida .kundvagn-produkt {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+body.produktsida .kundvagn-produkt img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Antal produkter */
+body.produktsida .kundvagn-tabell input[type="number"] {
+    width: 4.5rem;
+    padding: 0.45rem 0.6rem;
+    font: inherit;
+    color: 	#41175e;
+    background: transparent;
+    border: 1px solid 	#41175e;
+    border-radius: 8px;
+}
+
+/* Ta bort-knapp */
+body.produktsida .knapp-liten {
+    font-family: "Bodoni Moda", serif;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: 	#41175e;
+    background: none;
+    border: 0;
+    padding: 0;
+    text-underline-offset: 4px;
+    cursor: pointer;
+}
+
+body.produktsida .knapp-liten:hover,
+body.produktsida .knapp-liten:focus-visible {
+    text-decoration: underline;
+}
+
+/* Fortsätt handla */
+body.produktsida #varor > p a {
+    text-underline-offset: 4px;
+}
+
+
+/* Sammanfattning */
+body.produktsida main:has(.kundvagn-tabell) #sammanfattning {
+    max-width: 420px;
+    margin-left: auto;
+    padding: 2rem;
+    background-color: #d6c1e8;
+    border-radius: 16px;
+    text-align: center;
+}
+
+
+/* Rader med priser */
+body.produktsida .summa-rad {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+body.produktsida .summa-rad p {
+    margin-bottom: 0.5rem;
+}
+
+/* Totalbelopp */
+body.produktsida .summa-rad.total {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid 	#41175e;
+    font-weight: 500;
+    font-size: 1.15rem;
+}
+
+/* Kassaknapp */
+body.produktsida #sammanfattning .knapp {
+    display: block;
+    margin-top: 1.5rem;
+    text-align: center;
+    background: 	#41175e;
+    color: #f4f0e4  ;
+}
+
+body.produktsida #sammanfattning .knapp:hover,
+body.produktsida #sammanfattning .knapp:focus-visible {
+    background: 	#f4f0e4;
+    color: 	#41175e;
+}
+
+/* Ljuslila ruta runt sammanfattningen */
+body.produktsida main #sammanfattning {
+    background-color: 	#d6c1e8;
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+
+
+/* ---------- GEMENSAM FOOTER ------------- */
+
+/* Avslutande information om kontakt, öppettider,
+   sociala medier och kundservice.
+   Grid fördelar innehållet i fyra lika breda kolumner. */
+footer {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: center;
+    gap: 30px;
+    padding: 50px 5% 25px;
+    color: #41175e;
+    overflow-wrap: anywhere;
+    text-align: left;
+    background-color: #ece6d5;
+}
+
+/* Skapar ett enhetligt avstånd under rubrikerna. */
+footer h3 {
+    margin: 0 0 20px;
+}
+
+/* Skapar ett jämnt avstånd mellan textraderna. */
+footer p {
+    margin: 5px 0;
+}
+
+/* Länkar ärver footerns lila textfärg. */
+footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* FAQ-länken utformas som en knapp. */
+footer .faq a {
+    display: inline-block;
+    background-color: #d6c1e8;
+    color: #41175e;
+    padding: 10px 45px;
+    border-radius: 30px;
+    text-decoration: none;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+/* Hover på FAQ-knappen. */
+footer .faq a:hover {
+    background-color: #41175e;
+    color: #f4f0e4;
+    text-decoration: none;
+}
+/* Sociala medier placeras på separata rader. */
+footer .sociala-medier a {
+    display: block;
+    margin-bottom: 5px;
+}
+
+footer .sociala-medier a:hover {
+    text-decoration: underline;
+}
+
+/* Copyright-texten placeras centrerat under
+   samtliga fyra kolumner. */
+footer > p {
+    grid-column: 1 / -1;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #41175e;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 12px;
+}

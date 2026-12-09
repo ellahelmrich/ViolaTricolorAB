@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <!-- UTF-8 gör att svenska bokstäver som å, ä och ö visas korrekt. -->
+    <meta charset="UTF-8">
+
+    <!-- Gör att hemsidan anpassas efter skärmens bredd. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titeln som visas i webbläsarens flik. -->
+    <title>Viola Tricolor</title>
+
+    <!-- Kopplar HTML-filen till vår gemensamma CSS-fil. -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Hämtar typsnitten från Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+
+    <!-- HEADER STARTSIDA -->
+
+    <!-- Startsidan har egna klasser för headern så vi kan styla den
+         utan att påverka headern på de andra sidorna. -->
+    <header>
+
+        <!-- Div används för att gruppera loggan och kundvagnen
+             så de kan placeras bredvid varandra i CSS. -->
+        <div class="topprad-startsida">
+
+            <!-- LOGOTYP -->
+
+            <div class="logotyp-startsida">
+                <img src="Bilder/logotyp-horisontell.png"
+                     alt="Viola Tricolor logga">
+            </div>
+
+
+            <!-- KUNDVAGN -->
+
+            <!-- <a href> och <img> används så kunden kan klicka på
+                 bilden för att komma till kundvagnen.
+                 alt texten gör så att kunder med skärmläsare kan förstå bildens innehåll. -->
+            <div class="kundvagn-startsida">
+                <a href="kundvagn.html">
+                    <img src="Bilder/kundvagn.png" alt="Kundvagn">
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- HEADERBILDER -->
+         <!-- Div används för att gruppera de tre headerbilderna
+          så de kan placeras bredvid varandra i CSS.
+          Alt texterna gör så att kunder med skärmläsare kan förstå bildernas innehåll. -->
+          <div class="headerbild-startsida">
+            <img src="Bilder/header1.jpg" alt="Vattning av blommor">
+            <img src="Bilder/header2.jpg" alt="Viola Tricolors blomsterbutik">
+            <img src="Bilder/header3.jpg" alt="Trädgård med växter och blommor">
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <!-- Navigationsmenyn gör det lättare för användaren att klicka sig fram.
+             # används för att länka till olika delar av startsidan. -->
+        <nav>
+
+            <!-- Navigationslänkarna är placerade i en lista
+                 för att skapa en semantisk struktur. -->
+            <ul class="nav-startsida">
+                <li><a href="#utbud">UTBUD</a></li>
+                <li><a href="produkter.html">PRODUKTER</a></li>
+                <li><a href="blomsterbud.html">BLOMSTERBUD</a></li>
+                <li><a href="#oppettider">ÖPPETTIDER</a></li>
+                <li><a href="#om-oss">OM OSS</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HUVUDINNEHÅLL -->
+
+    <!-- Main innehåller sidans huvudsakliga innehåll. -->
+    <main>
+
+
+        
+
+        <!-- Section används för att gruppera välkomsttexten och bilden.
+             Texten och bilden har egna klasser så de kan stylas separat i CSS. -->
+        <section class="valkommen">
+
+            <div class="valkommen-text">
+
+                <!-- h1 används för att skapa sidans huvudrubrik -->
+                <h1>Viola Tricolor</h1>
+
+                <p>
+                    Här kan du beställa blommor och dekorationer
+                    som gör skillnad i hemmet, eller ge dina nära
+                    och kära den uppmärksamhet de förtjänar.
+                    Vi erbjuder också specialarrangemang
+                    för livets alla skeden.
+                </p>
+
+            </div>
+
+
+            <div class="valkommen-bild">
+                <img src="Bilder/skylt.jpg"
+                     alt="bild på skylt med logga på">
+            </div>
+
+        </section>
+
+
+        <!-- VÅRT UTBUD -->
+
+        <!-- Section används för att gruppera informationen om vårt utbud.
+             id gör det möjligt att länka direkt till denna sektion från navigationsmenyn. -->
+        <section class="utbud" id="utbud">
+
+            <!-- h2 används för att skapa en rubrik -->
+            <h2>Vårt utbud</h2>
+
+            <p>
+                Hos oss hittar du ett varierat utbud av växter
+                till både inomhus och utomhus, fröer, färska
+                snittblommor och handbundna buketter.
+                Du hittar även ett noggrant utvalt sortiment
+                av krukor och andra dekorativa tillbehör.
+            </p>
+
+
+            <img src="Bilder/produkter.jpg"
+                 alt="Utbud av blomfröer">
+
+            <img src="Bilder/blomsterbud-startsida.jpg"
+                 alt="Blombukett för blomsterbud">
+
+
+            <!-- PRODUKTER -->
+
+            <!-- Article används för att gruppera informationen om produkter
+                 och blomsterbud i två separata delar. -->
+            <article>
+
+                <!-- h3 används för att skapa en underrubrik -->
+                <h3>Produkter</h3>
+
+                <p>
+                    Upptäck vårt utbud av vackra krukor som
+                    lyfter dina växter och blir en fin detalj
+                    i hemmet. Här hittar du något för alla
+                    rum och stilar.
+                </p>
+
+                <!-- Länk till produkter -->
+                <a href="produkter.html">FLER PRODUKTER</a>
+
+            </article>
+
+
+            <!-- BLOMSTERBUD -->
+
+            <article>
+
+                <h3>Blomsterbud</h3>
+
+                <p>
+                    Överraska någon du tycker om med vackra
+                    blommor! Upptäck våra handbundna buketter,
+                    säsongens favoriter och fina presentpaket,
+                    perfekta för att sprida glädje, värme och
+                    omtanke vid livets alla tillfällen.
+                </p>
+
+                <!-- Länk till blomsterbud -->
+                <a href="blomsterbud.html">OM BLOMSTERBUD</a>
+
+            </article>
+
+        </section>
+
+
+        <!-- ÖPPETTIDER OCH KONTAKT -->
+
+        <!-- Section används för att gruppera öppettider och kontaktinformation.
+             id gör det möjligt att länka direkt till denna sektion från navigationsmenyn. -->
+        <div class="Öppettider">
+
+
+            <!-- ÖPPETTIDER -->
+
+            <article>
+
+                <img src="Bilder/butik.jpg"
+                     alt="Viola Tricolors blomsterbutik">
+
+                <h2 id="oppettider">Öppettider i butiken</h2>
+
+                <!-- strong elementet används för att framhäva viktig information -->
+                <p>Måndag–fredag: <strong>10.00–18.00</strong></p>
+                <p>Lördag: <strong>10.00–15.00</strong></p>
+                <p>Söndag: <strong>11.00–15.00</strong></p>
+
+            </article>
+
+
+            <!-- KONTAKT -->
+
+            <article>
+
+                <h2>Kontakt</h2>
+
+                <p>Telefon: <strong>0660-880 66</strong></p>
+                <p>E-mail: <strong>violatricolorab@ornskoldsvik.se</strong></p>
+                <p>Adress: <strong>Lasarettsgatan 15c</strong></p>
+                <p>Butikens adress: <strong>891 33 Örnsköldsvik</strong></p>
+
+            </article>
+
+        </div>
+
+
+        <!-- OM OSS -->
+
+        <!-- Section används för att gruppera informationen om företaget.
+             id gör det möjligt att länka direkt till denna sektion från navigationsmenyn. -->
+        <section class="om-oss" id="om-oss">
+
+            <div class="om-oss-innehall">
+
+                <img src="Bilder/om-oss.jpg"
+                     alt="Bild från Viola Tricolors verksamhet">
+
+
+                <div class="om-oss-text">
+
+                    <h2>Om oss</h2>
+
+                    <!-- p används för att dela upp texten i olika stycken
+                         för att göra det lättare för kunden att läsa. -->
+                    <p>
+                        Vi tror att blommor har en alldeles speciell
+                        förmåga att förmedla känslor, sprida glädje
+                        och göra vardagen lite vackrare.
+                        Vår passion är att skapa och förmedla
+                        vackra buketter som passar livets alla
+                        tillfällen. Oavsett om du vill överraska
+                        någon du tycker om, fira en speciell dag,
+                        visa uppskattning eller bara unna dig
+                        själv något fint, vill vi hjälpa dig att
+                        hitta den perfekta buketten.
+                    </p>
+
+                    <p>
+                        För oss handlar blommor om mer än bara
+                        färg och form. Det handlar om känslor,
+                        omtanke och de små ögonblicken som gör
+                        livet speciellt. Därför lägger vi stor
+                        vikt vid varje bukett och vill att varje
+                        beställning ska kännas lika personlig
+                        som tanken bakom den.
+                    </p>
+
+                    <p>
+                        Vi vill göra det enkelt att sprida
+                        blomsterlycka. Med några få klick kan
+                        du beställa dina favoriter och låta
+                        blommorna tala för sig själva.
+                    </p>
+
+                    <p>
+                        Tack för att du låter oss vara en del
+                        av dina speciella stunder.
+                        Med vänliga hälsningar från oss
+                        på Viola Tricolor.
+                    </p>
+
+                </div>
+
+            </div> 
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <!-- footern är samma på alla sidor och visar all viktig information -->
+    <footer>
+
+        <!-- strong elementet används för att framhäva viktig information
+             h4 används för att skapa en underrubrik -->
+        <section class="footer-kontakt">
+            <h3>KONTAKT</h3>
+            <p>Telefon: <strong>0660-880 66</strong></p>
+            <p>E-mail: <strong>violatricolorab@ornskoldsvik.se</strong></p>
+            <p>Adress: <strong>Lasarettsgatan 15c</strong></p>
+            <p>Butikens adress: <strong>891 33 Örnsköldsvik</strong></p>
+        </section>
+
+
+        <section class="oppettider">
+            <h3>ÖPPETTIDER</h3>
+            <p>Måndag–fredag: <strong>10.00–18.00</strong></p>
+            <p>Lördag: <strong>10.00–15.00</strong></p>
+            <p>Söndag: <strong>11.00–15.00</strong></p>
+        </section>
+
+
+        <!-- Länkarna tar kunden till sociala medier.
+             target="_blank" gör att länkarna öppnas i en ny flik. -->
+        <section class="sociala-medier">
+            <h3>FÖLJ OSS</h3>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        </section>
+
+
+        <section class="faq">
+            <h3>KUNDSERVICE</h3>
+            <p>Har du frågor? Besök vår FAQ.</p>
+            <a href="faq.html">FAQ</a>
+        </section>
+
+
+        <p>&copy; 2026 Viola Tricolor AB</p>
+
+    </footer>
+
+</body>
+</html>

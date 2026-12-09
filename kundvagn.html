@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <!-- UTF-8 gör att svenska bokstäver som å, ä och ö visas korrekt. -->
+    <meta charset="UTF-8">
+
+    <!-- Gör att hemsidan anpassas efter skärmens bredd. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titeln som visas i webbläsarens flik. -->
+    <title>Kundvagn | Viola Tricolor</title>
+
+    <!-- Kopplar HTML-filen till vår gemensamma CSS-fil. -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Hämtar typsnitten från Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+
+<!-- Samma klass som de individuella produktsidorna används så vi inte behöver skriva om cssen fler gånger.
+     Eftersom vi endast använder HTML och CSS i denna uppgift har vi försökt
+     efterlikna hur en fungerande kundvagn ska se ut visuellt utan att använda JavaScript.
+     Produkterna, priserna och knapparna används därför för att simulera en riktig kundvagn. -->
+<body class="produktsida">
+
+
+    <!-- NAVIGATION -->
+
+    <!-- Navigationsmenyn gör det lättare för användaren att klicka sig fram.-->
+    <header>
+        <nav class="nav">
+
+            <!-- <a href> och <img> används så kunden kan även komma till sidan via bilder
+                alt texten gör så att kunder med skärmsläsare kan förstå bildens innehåll. -->
+            <a href="index.html">
+                <img src="Bilder/logotyp-horisontell.png" alt="Viola Tricolor logga">
+            </a>
+
+            <!-- Navigationslänkarna är placerade i en lista
+                 för att skapa en semantisk struktur. -->
+            <ul>
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="produkter.html">Produkter</a></li>
+                <li><a href="blomsterbud.html">Blomsterbud</a></li>
+                <li><a href="index.html#om-oss">Om oss</a></li>
+
+
+                <li>
+                    <a href="kundvagn.html">
+                        <img src="Bilder/kundvagn.png" alt="Kundvagn" class="kundvagn-ikon">
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HUVUDINNEHÅLL -->
+
+    <!-- Main innehåller sidans huvudsakliga innehåll. -->
+    <main>
+
+        <!-- Section används för att gruppera sidans rubrik och introduktionstext.
+             id gör det möjligt att styla denna sektion separat i CSS. -->
+        <section id="intro">
+
+            <!-- h1 används för att skapa sidans huvudrubrik -->
+            <h1>Kundvagn</h1>
+
+            <p>
+                Här ser du det du har lagt i kundvagnen.
+                Kontrollera din order innan du går vidare
+                till kassan.
+            </p>
+
+        </section>
+
+
+        <!-- VAROR I KUNDVAGNEN -->
+
+        <!-- Section används för att gruppera alla varor i kundvagnen. -->
+        <section id="varor">
+
+            <!-- h2 används för att skapa en rubrik -->
+            <h2>Dina varor</h2>
+
+            <!-- Div används runt tabellen så vi enkelt kan styla den i CSS. -->
+            <div class="tabell-ram">
+
+                <!-- Table används för att skapa en tabell så kunden enkelt
+                     kan se produkternas pris, antal och summa.
+                     Produkterna i kundvagnen är exempel på hur den ska se ut. -->
+                <table class="kundvagn-tabell">
+
+                    <!-- Thead innehåller tabellens rubriker.
+                         tr används för att skapa en rad och th för att skapa rubrikceller.
+                         scope="col" visar att rubriken tillhör en kolumn. -->
+                    <thead>
+                        <tr>
+                            <th scope="col">Produkt</th>
+                            <th scope="col">Pris</th>
+                            <th scope="col">Antal</th>
+                            <th scope="col">Summa</th>
+
+                            <!-- Klassen dold-text används för att dölja texten visuellt
+                                 men kunder med skärmsläsare kan fortfarande läsa den. -->
+                            <th scope="col">
+                                <span class="dold-text">Ta bort</span>
+                            </th>
+                        </tr>
+                    </thead>
+
+
+                    <!-- Tbody innehåller tabellens varor.
+                         tr används för att skapa en rad och td för att skapa en cell. -->
+                    <tbody>
+
+
+                        <!-- KRUKA FRIDA -->
+
+                        <tr>
+                            <td>
+
+                                <!-- Div används för att gruppera produktbilden och produktnamnet
+                                     så de kan placeras bredvid varandra i CSS.
+                                     Alt texten är tom eftersom produktnamnet redan står bredvid bilden. -->
+                                <div class="kundvagn-produkt">
+                                    <img src="Bilder/krukafrida.webp" alt="kruka frida">
+                                    <span>Kruka Frida</span>
+                                </div>
+
+                            </td>
+
+                            <td>199 kr</td>
+
+                            <td>
+
+                                <!-- Label kopplas till input genom for och id
+                                     så kunder med skärmsläsare vet vilken produkt fältet tillhör. -->
+                                <label class="dold-text" for="antal-1">
+                                    Antal Kruka Frida
+                                </label>
+
+                                <!-- input type="number" används för att skapa ett fält för siffror.
+                                     value anger antalet som visas från början.
+                                     min och max anger det lägsta och högsta tillåtna antalet. -->
+                                <input type="number"
+                                       id="antal-1"
+                                       name="antal-1"
+                                       value="2"
+                                       min="1"
+                                       max="99">
+
+                            </td>
+
+                            <td>398 kr</td>
+
+                            <td>
+
+                                <!-- button funktionen skapar en knapp på hemsidan som man senare kan styla med CSS.
+                                     aria-label gör så att kunder med skärmsläsare vet vilken produkt knappen gäller.
+                                     Knappen visar hur funktionen ska se ut men tar inte bort produkten. -->
+                                <button type="button"
+                                        class="knapp-liten"
+                                        aria-label="Ta bort Kruka Frida">
+                                    Ta bort
+                                </button>
+
+                            </td>
+                        </tr>
+
+
+                        <!-- MÅNADENS BUKETT -->
+
+                        <!-- Samma klasser används för alla produkter så de får samma layout
+                             och vi inte behöver skriva om cssen fler gånger. -->
+                        <tr>
+                            <td>
+
+                                <div class="kundvagn-produkt">
+                                    <img src="Bilder/manadensbukett1.webp" alt="månadens bukett">
+                                    <span>Månadens bukett</span>
+                                </div>
+
+                            </td>
+
+                            <td>399 kr</td>
+
+                            <td>
+                                <label class="dold-text" for="antal-2">
+                                    Antal av Månadens bukett
+                                </label>
+
+                                <input type="number"
+                                       id="antal-2"
+                                       name="antal-2"
+                                       value="1"
+                                       min="1"
+                                       max="99">
+                            </td>
+
+                            <td>399 kr</td>
+
+                            <td>
+                                <button type="button"
+                                        class="knapp-liten"
+                                        aria-label="Ta bort Månadens bukett">
+                                    Ta bort
+                                </button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Länk tillbaka till produkter -->
+            <p>
+                <a href="produkter.html">Fortsätt handla</a>
+            </p>
+
+        </section>
+
+
+        <!-- ORDERSAMMANFATTNING -->
+
+        <!-- Section används för att gruppera informationen om kundens order.
+             Priserna är fasta exempel och ändras inte automatiskt när kunden ändrar antalet. -->
+        <section id="sammanfattning">
+
+            <h2>Sammanfattning</h2>
+
+            <!-- Div används för att gruppera texten och priset
+                 så de kan placeras bredvid varandra i CSS. -->
+            <div class="summa-rad">
+                <p>Delsumma</p>
+                <p>797 kr</p>
+            </div>
+
+            <div class="summa-rad">
+                <p>Frakt</p>
+                <p>49 kr</p>
+            </div>
+
+            <!-- Klassen total används för att kunna framhäva totalsumman
+                 utan att påverka de andra priserna. -->
+            <div class="summa-rad total">
+                <p>Totalt</p>
+                <p>846 kr</p>
+            </div>
+
+            <!-- Länk till kassan som stylas som en knapp i CSS -->
+            <a class="knapp" href="kassa.html">Gå till kassan</a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <!-- footern är samma på alla sidor och visar all viktig information -->
+    <footer>
+
+        <!-- strong elementet används för att framhäva viktig information
+             h4 används för att skapa en underrubrik -->
+        <section class="footer-kontakt">
+            <h3>KONTAKT</h3>
+            <p>Telefon: <strong>0660-880 66</strong></p>
+            <p>E-mail: <strong>violatricolorab@ornskoldsvik.se</strong></p>
+            <p>Adress: <strong>Lasarettsgatan 15c</strong></p>
+            <p>Butikens adress: <strong>891 33 Örnsköldsvik</strong></p>
+        </section>
+
+
+        <section class="oppettider">
+            <h3>ÖPPETTIDER</h3>
+            <p>Måndag–fredag: <strong>10.00–18.00</strong></p>
+            <p>Lördag: <strong>10.00–15.00</strong></p>
+            <p>Söndag: <strong>11.00 - 15.00</strong></p>
+        </section>
+
+
+        <!-- Länkarna tar kunden till sociala medier.
+             target="_blank" gör att länkarna öppnas i en ny flik. -->
+        <section class="sociala-medier">
+            <h3>FÖLJ OSS</h3>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        </section>
+
+
+        <section class="faq">
+            <h3>KUNDSERVICE</h3>
+            <p>Har du frågor? Besök vår FAQ.</p>
+            <a href="faq.html">FAQ</a>
+        </section>
+
+
+        <p>&copy; 2026 Viola Tricolor AB</p>
+
+    </footer>
+
+</body>
+</html>

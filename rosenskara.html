@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <!-- UTF-8 gör att svenska bokstäver som å, ä och ö visas korrekt. -->
+    <meta charset="UTF-8">
+
+    <!-- Gör att hemsidan anpassas efter skärmens bredd. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titeln som visas i webbläsarens flik. -->
+    <title>Rosenskärafröer | Viola Tricolor</title>
+
+    <!-- Kopplar HTML-filen till vår gemensamma CSS-fil. -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Hämtar typsnitten från Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+
+<!-- En gemensam klass för de individuella produktsidorna vilket gör det lättare att inte behöva skriva om cssen fler gånger. -->
+<body class="produktsida">
+
+
+
+    <!--  NAVIGATION -->
+
+    <!-- Navigationsmenyn gör det lättare för användaren att klicka sig fram.-->
+    <header>
+        <nav class="nav">
+
+            <!-- <a href> och <img> används så kunden kan även komma till sidan via bilder
+                alt texten gör så att kunder med skärmsläsare kan förstå bildens innehåll. -->
+            <a href="index.html">
+                <img src="Bilder/logotyp-horisontell.png" alt="Viola Tricolor logga">
+            </a>
+
+            <!-- Navigationslänkarna är placerade i en lista
+                 för att skapa en semantisk struktur. -->
+            <ul>
+                <li><a href="index.html">Hem</a></li>
+                <li><a href="produkter.html">Produkter</a></li>
+                <li><a href="blomsterbud.html">Blomsterbud</a></li>
+                <li><a href="index.html#om-oss">Om oss</a></li>
+
+
+                <li>
+                    <a href="kundvagn.html">
+                        <img src="Bilder/kundvagn.png" alt="Kundvagn" class="kundvagn-ikon">
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- PRODUKTINFORMATION -->
+
+
+    <main>
+
+        <!-- <section class används för att gruppera produktinformation och 
+         gör det lättare att återanvända layouten i css -->
+        <section class="produkt">
+
+            <!-- Div används för att gruppera produktbilden för när man lägger på css -->
+            <div class="produktbild">
+                <img src="Bilder/rosenkarafro1.jpg"
+                     alt="Rosa rosenskära med tunna kronblad">
+
+                <img src="Bilder/rosenkara.nara1.webp"
+                     alt="Närbild på frön från rosenskära">
+            </div>
+
+
+            <div class="produktinformation">
+
+                <!-- h1 används för att skapa sidans huvudrubrik -->
+                <h1>Rosenskära</h1>
+
+                <p class="pris">39 kr</p>
+
+
+                <p>
+                    Skapa en blomstrande trädgård med
+                    vacker rosenskära! Denna lättodlade
+                    sommarblomma bjuder på eleganta
+                    blommor i rosa, vitt och lila.
+                    Perfekt för rabatter, blomsterängar
+                    och som snittblomma i buketter.
+                </p>
+
+                <!-- button funktionen skapar en knapp på hemsidan som man senare kan styla med CSS -->
+                <button type="button">Lägg till i kundvagn</button>
+
+            </div>
+
+        </section>
+
+
+        <!--  ODLINGSINFORMATION -->
+
+
+        <section class="odlingsinformation">
+
+            <!-- h2 används för att skapa en rubrik -->
+            <h2>Så odlar du rosenskära</h2>
+
+
+            <p>
+                Rosenskära trivs bäst på en solig
+                plats i väldränerad jord.
+                Fröerna kan förodlas inomhus under
+                våren eller sås direkt utomhus
+                när risken för frost är över.
+                Plocka bort vissna blommor för
+                att uppmuntra ny blomning.
+            </p>
+
+            <!-- h3 används för att skapa en underrubrik -->
+            <h3>Odlingsråd</h3>
+
+            <!-- ul och li används för att skapa en punktlista -->
+            <ul>
+                <li>Placering: Soligt</li>
+                <li>Sådd: Mars–maj</li>
+                <li>Blomning: Juli–oktober</li>
+                <li>Vattning: Måttlig</li>
+            </ul>
+
+        </section>
+
+        <!-- Länk tillbaka till fröer -->
+        <a href="froer.html" class="tillbaka-lank">Tillbaka till fröer</a>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <!-- footern är samma på alla sidor och visar all viktig information -->
+    <footer>
+
+        <!-- strong elementet används för att framhäva viktig information 
+             h4 används för att skapa en underrubrik -->
+        <section class="footer-kontakt">
+            <h3>KONTAKT</h3>
+            <p>Telefon: <strong>0660-880 66</strong></p>
+            <p>E-mail: <strong>violatricolorab@ornskoldsvik.se</strong></p>
+            <p>Adress: <strong>Lasarettsgatan 15c</strong></p>
+            <p>Butikens adress: <strong>891 33 Örnsköldsvik</strong></p>
+        </section>
+
+
+        <section class="oppettider">
+            <h3>ÖPPETTIDER</h3>
+            <p>Måndag–fredag: <strong>10.00–18.00</strong></p>
+            <p>Lördag: <strong>10.00–15.00</strong></p>
+            <p>Söndag: <strong>11.00–15.00</strong></p>
+        </section>
+
+
+
+
+        <!-- Länkarna tar kunden till sociala medier.
+     target="_blank" gör att länkarna öppnas i en ny flik. -->
+        <section class="sociala-medier">
+            <h3>FÖLJ OSS</h3>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        </section>
+
+
+        <section class="faq">
+            <h3>KUNDSERVICE</h3>
+            <p>Har du frågor? Besök vår FAQ.</p>
+            <a href="faq.html">FAQ</a>
+        </section>
+
+
+        <p>&copy; 2026 Viola Tricolor AB</p>
+
+    </footer>
+
+</body>
+</html>
